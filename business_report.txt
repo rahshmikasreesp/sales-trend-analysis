@@ -1,0 +1,34 @@
+
+CUSTOMER SALES TREND ANALYSIS
+=============================
+
+1. PROJECT OVERVIEW
+This project analyses e-commerce sales data to identify
+revenue trends, best-performing categories and valuable customers.
+
+2. DATASET DETAILS
+- Total Orders: 2000
+- Total Customers: 300
+- Total Revenue: Rs. 2404233.29
+
+3. MONTHLY SALES ANALYSIS
+- Best Month: 2025-02
+- Worst Month: 2025-08
+
+4. CATEGORY ANALYSIS
+- Highest Revenue Category: Fashion
+- Lowest Revenue Category: Books
+
+5. CUSTOMER ANALYSIS
+- Top 10% Customer Revenue Contribution: 18.94%
+
+6. BUSINESS RECOMMENDATIONS
+- Increase marketing for the highest revenue category.
+- Improve promotions for the lowest revenue category.
+- Provide loyalty rewards to retain valuable customers.
+
+7. CONCLUSION
+The analysis helps identify sales trends, profitable
+categories and valuable customers for better business decisions.
+
+Note: This project uses a synthetically generated dataset.
